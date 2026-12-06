@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Made by Lucifer
+# Telegram: @LuciferXFighter
 # quick-backup
 # Problem: you are afraid of losing your files, but backups feel like work.
 # This script makes a timestamped compressed backup of any folder with
